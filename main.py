@@ -11,9 +11,9 @@ two buttons that are both the same threat.
 import os
 
 POPUP = (
-    "Restart required. We could've asked at 9 a.m. with 2 tabs open; "
+    "Restart required. We could've asked at 9am, 2 tabs open; "
     "we waited for 40 unsaved tabs and your one good paragraph. "
-    "They'll restore as login pages. We moved an icon. [Now] [Mid-call]"
+    "Half will restore as login pages. All this to move one icon. [Now] [Mid-call]"
 )
 
 MAX_CHARS = 199
